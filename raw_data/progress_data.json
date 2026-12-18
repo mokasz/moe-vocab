@@ -1,13 +1,13 @@
 {
   "progress": [
     {
-      "word_key": "1135",
+      "word_key": "1325",
       "status": "green",
-      "ease_factor": 2.88,
+      "ease_factor": 2.68,
       "interval_days": 3,
       "repetitions": 1,
-      "last_studied": "2026-12-16",
-      "next_review": "2026-12-18"
+      "last_studied": "2026-12-18",
+      "next_review": "2026-12-20"
     },
     {
       "word_key": "1290",
@@ -55,13 +55,13 @@
       "next_review": "2028-03-13"
     },
     {
-      "word_key": "1325",
-      "status": "red",
-      "ease_factor": 2.58,
-      "interval_days": 1,
-      "repetitions": 0,
-      "last_studied": "2026-12-16",
-      "next_review": "2026-12-16"
+      "word_key": "1135",
+      "status": "green",
+      "ease_factor": 2.98,
+      "interval_days": 6,
+      "repetitions": 2,
+      "last_studied": "2026-12-18",
+      "next_review": "2026-12-23"
     },
     {
       "word_key": "1577",
@@ -91,15 +91,6 @@
       "next_review": "2027-03-31"
     },
     {
-      "word_key": "969",
-      "status": "green",
-      "ease_factor": 2.96,
-      "interval_days": 145,
-      "repetitions": 5,
-      "last_studied": "2026-10-24",
-      "next_review": "2027-03-17"
-    },
-    {
       "word_key": "1613",
       "status": "green",
       "ease_factor": 2.96,
@@ -107,6 +98,15 @@
       "repetitions": 5,
       "last_studied": "2026-12-06",
       "next_review": "2027-04-29"
+    },
+    {
+      "word_key": "969",
+      "status": "green",
+      "ease_factor": 3.06,
+      "interval_days": 444,
+      "repetitions": 6,
+      "last_studied": "2026-12-18",
+      "next_review": "2028-03-05"
     },
     {
       "word_key": "1814",
@@ -505,13 +505,13 @@
       "next_review": "2027-07-17"
     },
     {
-      "word_key": "64",
+      "word_key": "69",
       "status": "green",
-      "ease_factor": 3,
-      "interval_days": 147,
-      "repetitions": 5,
-      "last_studied": "2026-10-20",
-      "next_review": "2027-03-15"
+      "ease_factor": 3.1,
+      "interval_days": 456,
+      "repetitions": 6,
+      "last_studied": "2026-12-18",
+      "next_review": "2028-03-17"
     },
     {
       "word_key": "248",
@@ -530,6 +530,15 @@
       "repetitions": 7,
       "last_studied": "2026-12-08",
       "next_review": "2027-05-29"
+    },
+    {
+      "word_key": "64",
+      "status": "green",
+      "ease_factor": 3.1,
+      "interval_days": 456,
+      "repetitions": 6,
+      "last_studied": "2026-12-18",
+      "next_review": "2028-03-17"
     },
     {
       "word_key": "243",
@@ -611,15 +620,6 @@
       "repetitions": 5,
       "last_studied": "2026-11-05",
       "next_review": "2027-03-31"
-    },
-    {
-      "word_key": "69",
-      "status": "green",
-      "ease_factor": 3,
-      "interval_days": 147,
-      "repetitions": 5,
-      "last_studied": "2026-10-20",
-      "next_review": "2027-03-15"
     },
     {
       "word_key": "63",
@@ -712,15 +712,6 @@
       "next_review": "2027-05-29"
     },
     {
-      "word_key": "13",
-      "status": "green",
-      "ease_factor": 2.98,
-      "interval_days": 146,
-      "repetitions": 5,
-      "last_studied": "2026-10-20",
-      "next_review": "2027-03-14"
-    },
-    {
       "word_key": "1632",
       "status": "green",
       "ease_factor": 2.6,
@@ -800,6 +791,15 @@
       "repetitions": 7,
       "last_studied": "2026-12-12",
       "next_review": "2027-06-26"
+    },
+    {
+      "word_key": "13",
+      "status": "green",
+      "ease_factor": 3.08,
+      "interval_days": 450,
+      "repetitions": 6,
+      "last_studied": "2026-12-18",
+      "next_review": "2028-03-11"
     },
     {
       "word_key": "1826",
@@ -1081,6 +1081,15 @@
       "next_review": "2027-06-03"
     },
     {
+      "word_key": "74",
+      "status": "green",
+      "ease_factor": 3.1,
+      "interval_days": 456,
+      "repetitions": 6,
+      "last_studied": "2026-12-18",
+      "next_review": "2028-03-17"
+    },
+    {
       "word_key": "197",
       "status": "green",
       "ease_factor": 2.66,
@@ -1162,13 +1171,13 @@
       "next_review": "2027-10-29"
     },
     {
-      "word_key": "70",
+      "word_key": "376",
       "status": "green",
-      "ease_factor": 3,
-      "interval_days": 147,
-      "repetitions": 5,
-      "last_studied": "2026-10-22",
-      "next_review": "2027-03-17"
+      "ease_factor": 2.98,
+      "interval_days": 378,
+      "repetitions": 6,
+      "last_studied": "2026-12-18",
+      "next_review": "2027-12-30"
     },
     {
       "word_key": "1031",
@@ -1187,15 +1196,6 @@
       "repetitions": 5,
       "last_studied": "2026-11-13",
       "next_review": "2027-04-08"
-    },
-    {
-      "word_key": "73",
-      "status": "green",
-      "ease_factor": 3,
-      "interval_days": 147,
-      "repetitions": 5,
-      "last_studied": "2026-10-22",
-      "next_review": "2027-03-17"
     },
     {
       "word_key": "379",
@@ -1225,15 +1225,6 @@
       "next_review": "2027-03-31"
     },
     {
-      "word_key": "74",
-      "status": "green",
-      "ease_factor": 3,
-      "interval_days": 147,
-      "repetitions": 5,
-      "last_studied": "2026-10-22",
-      "next_review": "2027-03-17"
-    },
-    {
       "word_key": "380",
       "status": "green",
       "ease_factor": 2.86,
@@ -1241,6 +1232,15 @@
       "repetitions": 6,
       "last_studied": "2026-12-15",
       "next_review": "2027-10-24"
+    },
+    {
+      "word_key": "70",
+      "status": "green",
+      "ease_factor": 3.1,
+      "interval_days": 456,
+      "repetitions": 6,
+      "last_studied": "2026-12-18",
+      "next_review": "2028-03-17"
     },
     {
       "word_key": "72",
@@ -1252,15 +1252,6 @@
       "next_review": "2027-07-15"
     },
     {
-      "word_key": "376",
-      "status": "green",
-      "ease_factor": 2.88,
-      "interval_days": 127,
-      "repetitions": 5,
-      "last_studied": "2026-11-11",
-      "next_review": "2027-03-17"
-    },
-    {
       "word_key": "71",
       "status": "green",
       "ease_factor": 2.4,
@@ -1268,6 +1259,15 @@
       "repetitions": 6,
       "last_studied": "2026-11-27",
       "next_review": "2027-05-07"
+    },
+    {
+      "word_key": "73",
+      "status": "green",
+      "ease_factor": 3.1,
+      "interval_days": 456,
+      "repetitions": 6,
+      "last_studied": "2026-12-18",
+      "next_review": "2028-03-17"
     },
     {
       "word_key": "331",
@@ -1630,6 +1630,15 @@
       "next_review": "2027-10-26"
     },
     {
+      "word_key": "76",
+      "status": "green",
+      "ease_factor": 3.1,
+      "interval_days": 456,
+      "repetitions": 6,
+      "last_studied": "2026-12-18",
+      "next_review": "2028-03-17"
+    },
+    {
       "word_key": "121",
       "status": "green",
       "ease_factor": 2.28,
@@ -1684,22 +1693,13 @@
       "next_review": "2027-05-31"
     },
     {
-      "word_key": "76",
+      "word_key": "84",
       "status": "green",
-      "ease_factor": 3,
-      "interval_days": 147,
-      "repetitions": 5,
-      "last_studied": "2026-10-22",
-      "next_review": "2027-03-17"
-    },
-    {
-      "word_key": "83",
-      "status": "green",
-      "ease_factor": 3,
-      "interval_days": 147,
-      "repetitions": 5,
-      "last_studied": "2026-10-22",
-      "next_review": "2027-03-17"
+      "ease_factor": 3.1,
+      "interval_days": 456,
+      "repetitions": 6,
+      "last_studied": "2026-12-18",
+      "next_review": "2028-03-17"
     },
     {
       "word_key": "1866",
@@ -1729,13 +1729,13 @@
       "next_review": "2027-08-02"
     },
     {
-      "word_key": "1863",
+      "word_key": "81",
       "status": "green",
-      "ease_factor": 2.94,
-      "interval_days": 50,
-      "repetitions": 4,
-      "last_studied": "2026-12-16",
-      "next_review": "2027-02-03"
+      "ease_factor": 3.1,
+      "interval_days": 456,
+      "repetitions": 6,
+      "last_studied": "2026-12-18",
+      "next_review": "2028-03-17"
     },
     {
       "word_key": "1175",
@@ -1756,13 +1756,13 @@
       "next_review": "2027-03-30"
     },
     {
-      "word_key": "84",
+      "word_key": "1863",
       "status": "green",
-      "ease_factor": 3,
-      "interval_days": 147,
+      "ease_factor": 3.04,
+      "interval_days": 152,
       "repetitions": 5,
-      "last_studied": "2026-10-22",
-      "next_review": "2027-03-17"
+      "last_studied": "2026-12-18",
+      "next_review": "2027-05-18"
     },
     {
       "word_key": "1104",
@@ -1774,13 +1774,13 @@
       "next_review": "2027-11-07"
     },
     {
-      "word_key": "81",
+      "word_key": "82",
       "status": "green",
-      "ease_factor": 3,
-      "interval_days": 147,
-      "repetitions": 5,
-      "last_studied": "2026-10-22",
-      "next_review": "2027-03-17"
+      "ease_factor": 3.1,
+      "interval_days": 456,
+      "repetitions": 6,
+      "last_studied": "2026-12-18",
+      "next_review": "2028-03-17"
     },
     {
       "word_key": "1869",
@@ -1855,13 +1855,13 @@
       "next_review": "2027-12-07"
     },
     {
-      "word_key": "82",
+      "word_key": "83",
       "status": "green",
-      "ease_factor": 3,
-      "interval_days": 147,
-      "repetitions": 5,
-      "last_studied": "2026-10-22",
-      "next_review": "2027-03-17"
+      "ease_factor": 3.1,
+      "interval_days": 456,
+      "repetitions": 6,
+      "last_studied": "2026-12-18",
+      "next_review": "2028-03-17"
     },
     {
       "word_key": "80",
@@ -2269,22 +2269,13 @@
       "next_review": "2027-03-25"
     },
     {
-      "word_key": "87",
-      "status": "green",
-      "ease_factor": 3,
-      "interval_days": 147,
-      "repetitions": 5,
-      "last_studied": "2026-10-23",
-      "next_review": "2027-03-18"
-    },
-    {
       "word_key": "88",
       "status": "green",
-      "ease_factor": 3,
-      "interval_days": 147,
-      "repetitions": 5,
-      "last_studied": "2026-10-23",
-      "next_review": "2027-03-18"
+      "ease_factor": 3.1,
+      "interval_days": 456,
+      "repetitions": 6,
+      "last_studied": "2026-12-18",
+      "next_review": "2028-03-17"
     },
     {
       "word_key": "1424",
@@ -2294,6 +2285,15 @@
       "repetitions": 6,
       "last_studied": "2026-11-19",
       "next_review": "2027-05-22"
+    },
+    {
+      "word_key": "86",
+      "status": "green",
+      "ease_factor": 3.1,
+      "interval_days": 456,
+      "repetitions": 6,
+      "last_studied": "2026-12-18",
+      "next_review": "2028-03-17"
     },
     {
       "word_key": "200",
@@ -2323,13 +2323,13 @@
       "next_review": "2027-10-25"
     },
     {
-      "word_key": "86",
+      "word_key": "87",
       "status": "green",
-      "ease_factor": 3,
-      "interval_days": 147,
-      "repetitions": 5,
-      "last_studied": "2026-10-23",
-      "next_review": "2027-03-18"
+      "ease_factor": 3.1,
+      "interval_days": 456,
+      "repetitions": 6,
+      "last_studied": "2026-12-18",
+      "next_review": "2028-03-17"
     },
     {
       "word_key": "1428",
@@ -2755,6 +2755,15 @@
       "next_review": "2027-04-06"
     },
     {
+      "word_key": "298",
+      "status": "green",
+      "ease_factor": 2.96,
+      "interval_days": 373,
+      "repetitions": 6,
+      "last_studied": "2026-12-18",
+      "next_review": "2027-12-25"
+    },
+    {
       "word_key": "255",
       "status": "green",
       "ease_factor": 2.98,
@@ -2843,15 +2852,6 @@
       "repetitions": 5,
       "last_studied": "2026-11-10",
       "next_review": "2027-04-05"
-    },
-    {
-      "word_key": "298",
-      "status": "green",
-      "ease_factor": 2.86,
-      "interval_days": 126,
-      "repetitions": 5,
-      "last_studied": "2026-11-12",
-      "next_review": "2027-03-17"
     },
     {
       "word_key": "847",
@@ -3151,15 +3151,6 @@
       "next_review": "2028-03-15"
     },
     {
-      "word_key": "1450",
-      "status": "green",
-      "ease_factor": 2.3,
-      "interval_days": 127,
-      "repetitions": 6,
-      "last_studied": "2026-11-10",
-      "next_review": "2027-03-16"
-    },
-    {
       "word_key": "1453",
       "status": "green",
       "ease_factor": 3.1,
@@ -3275,6 +3266,15 @@
       "repetitions": 5,
       "last_studied": "2026-10-30",
       "next_review": "2027-03-25"
+    },
+    {
+      "word_key": "1450",
+      "status": "green",
+      "ease_factor": 2.4,
+      "interval_days": 305,
+      "repetitions": 7,
+      "last_studied": "2026-12-18",
+      "next_review": "2027-10-18"
     },
     {
       "word_key": "136",
@@ -3394,13 +3394,13 @@
       "next_review": "2027-12-21"
     },
     {
-      "word_key": "1467",
+      "word_key": "1462",
       "status": "green",
-      "ease_factor": 2.32,
-      "interval_days": 130,
-      "repetitions": 6,
-      "last_studied": "2026-11-05",
-      "next_review": "2027-03-14"
+      "ease_factor": 2.38,
+      "interval_days": 298,
+      "repetitions": 7,
+      "last_studied": "2026-12-18",
+      "next_review": "2027-10-11"
     },
     {
       "word_key": "1465",
@@ -3475,6 +3475,15 @@
       "next_review": "2027-04-03"
     },
     {
+      "word_key": "1467",
+      "status": "green",
+      "ease_factor": 2.42,
+      "interval_days": 315,
+      "repetitions": 7,
+      "last_studied": "2026-12-18",
+      "next_review": "2027-10-28"
+    },
+    {
       "word_key": "209",
       "status": "green",
       "ease_factor": 3,
@@ -3482,15 +3491,6 @@
       "repetitions": 5,
       "last_studied": "2026-11-04",
       "next_review": "2027-03-30"
-    },
-    {
-      "word_key": "1462",
-      "status": "green",
-      "ease_factor": 2.28,
-      "interval_days": 125,
-      "repetitions": 6,
-      "last_studied": "2026-11-14",
-      "next_review": "2027-03-18"
     },
     {
       "word_key": "1471",
@@ -3637,13 +3637,13 @@
       "next_review": "2027-05-31"
     },
     {
-      "word_key": "1018",
+      "word_key": "39",
       "status": "green",
-      "ease_factor": 2.84,
-      "interval_days": 125,
-      "repetitions": 5,
-      "last_studied": "2026-11-13",
-      "next_review": "2027-03-17"
+      "ease_factor": 2.4,
+      "interval_days": 305,
+      "repetitions": 7,
+      "last_studied": "2026-12-18",
+      "next_review": "2027-10-18"
     },
     {
       "word_key": "1044",
@@ -3691,13 +3691,13 @@
       "next_review": "2027-04-01"
     },
     {
-      "word_key": "47",
+      "word_key": "1018",
       "status": "green",
-      "ease_factor": 2.98,
-      "interval_days": 146,
-      "repetitions": 5,
-      "last_studied": "2026-10-22",
-      "next_review": "2027-03-16"
+      "ease_factor": 2.94,
+      "interval_days": 368,
+      "repetitions": 6,
+      "last_studied": "2026-12-18",
+      "next_review": "2027-12-20"
     },
     {
       "word_key": "1048",
@@ -3754,13 +3754,13 @@
       "next_review": "2027-10-23"
     },
     {
-      "word_key": "39",
+      "word_key": "47",
       "status": "green",
-      "ease_factor": 2.3,
-      "interval_days": 127,
+      "ease_factor": 3.08,
+      "interval_days": 450,
       "repetitions": 6,
-      "last_studied": "2026-11-12",
-      "next_review": "2027-03-18"
+      "last_studied": "2026-12-18",
+      "next_review": "2028-03-11"
     },
     {
       "word_key": "1005",
@@ -4267,6 +4267,15 @@
       "next_review": "2027-03-29"
     },
     {
+      "word_key": "1495",
+      "status": "green",
+      "ease_factor": 2.42,
+      "interval_days": 315,
+      "repetitions": 7,
+      "last_studied": "2026-12-18",
+      "next_review": "2027-10-28"
+    },
+    {
       "word_key": "1497",
       "status": "green",
       "ease_factor": 2.88,
@@ -4319,15 +4328,6 @@
       "repetitions": 7,
       "last_studied": "2026-12-09",
       "next_review": "2027-06-17"
-    },
-    {
-      "word_key": "1495",
-      "status": "green",
-      "ease_factor": 2.32,
-      "interval_days": 130,
-      "repetitions": 6,
-      "last_studied": "2026-11-05",
-      "next_review": "2027-03-14"
     },
     {
       "word_key": "1498",
@@ -4681,6 +4681,15 @@
       "next_review": "2027-12-16"
     },
     {
+      "word_key": "1280",
+      "status": "green",
+      "ease_factor": 3.06,
+      "interval_days": 444,
+      "repetitions": 6,
+      "last_studied": "2026-12-18",
+      "next_review": "2028-03-05"
+    },
+    {
       "word_key": "223",
       "status": "green",
       "ease_factor": 3,
@@ -4688,15 +4697,6 @@
       "repetitions": 5,
       "last_studied": "2026-11-04",
       "next_review": "2027-03-30"
-    },
-    {
-      "word_key": "1280",
-      "status": "green",
-      "ease_factor": 2.96,
-      "interval_days": 145,
-      "repetitions": 5,
-      "last_studied": "2026-10-23",
-      "next_review": "2027-03-16"
     },
     {
       "word_key": "1304",
@@ -4951,6 +4951,15 @@
       "next_review": "2027-03-28"
     },
     {
+      "word_key": "112",
+      "status": "green",
+      "ease_factor": 2.96,
+      "interval_days": 373,
+      "repetitions": 6,
+      "last_studied": "2026-12-18",
+      "next_review": "2027-12-25"
+    },
+    {
       "word_key": "108",
       "status": "green",
       "ease_factor": 2.64,
@@ -4958,15 +4967,6 @@
       "repetitions": 6,
       "last_studied": "2026-12-02",
       "next_review": "2027-07-17"
-    },
-    {
-      "word_key": "112",
-      "status": "green",
-      "ease_factor": 2.86,
-      "interval_days": 126,
-      "repetitions": 5,
-      "last_studied": "2026-11-09",
-      "next_review": "2027-03-14"
     },
     {
       "word_key": "360",
@@ -5104,13 +5104,13 @@
       "next_review": "2027-07-23"
     },
     {
-      "word_key": "1389",
+      "word_key": "1393",
       "status": "green",
-      "ease_factor": 2.98,
-      "interval_days": 146,
-      "repetitions": 5,
-      "last_studied": "2026-10-21",
-      "next_review": "2027-03-15"
+      "ease_factor": 3.08,
+      "interval_days": 450,
+      "repetitions": 6,
+      "last_studied": "2026-12-18",
+      "next_review": "2028-03-11"
     },
     {
       "word_key": "164",
@@ -5122,13 +5122,13 @@
       "next_review": "2027-03-28"
     },
     {
-      "word_key": "1372",
+      "word_key": "1389",
       "status": "green",
-      "ease_factor": 2.98,
-      "interval_days": 146,
-      "repetitions": 5,
-      "last_studied": "2026-10-21",
-      "next_review": "2027-03-15"
+      "ease_factor": 3.08,
+      "interval_days": 450,
+      "repetitions": 6,
+      "last_studied": "2026-12-18",
+      "next_review": "2028-03-11"
     },
     {
       "word_key": "161",
@@ -5158,13 +5158,13 @@
       "next_review": "2027-04-10"
     },
     {
-      "word_key": "1391",
+      "word_key": "1390",
       "status": "green",
-      "ease_factor": 2.98,
-      "interval_days": 146,
-      "repetitions": 5,
-      "last_studied": "2026-10-22",
-      "next_review": "2027-03-16"
+      "ease_factor": 3.06,
+      "interval_days": 444,
+      "repetitions": 6,
+      "last_studied": "2026-12-18",
+      "next_review": "2028-03-05"
     },
     {
       "word_key": "1401",
@@ -5201,15 +5201,6 @@
       "repetitions": 6,
       "last_studied": "2026-12-07",
       "next_review": "2027-09-05"
-    },
-    {
-      "word_key": "1390",
-      "status": "green",
-      "ease_factor": 2.96,
-      "interval_days": 145,
-      "repetitions": 5,
-      "last_studied": "2026-10-24",
-      "next_review": "2027-03-17"
     },
     {
       "word_key": "1385",
@@ -5275,13 +5266,13 @@
       "next_review": "2027-07-23"
     },
     {
-      "word_key": "1393",
+      "word_key": "1391",
       "status": "green",
-      "ease_factor": 2.98,
-      "interval_days": 146,
-      "repetitions": 5,
-      "last_studied": "2026-10-21",
-      "next_review": "2027-03-15"
+      "ease_factor": 3.08,
+      "interval_days": 450,
+      "repetitions": 6,
+      "last_studied": "2026-12-18",
+      "next_review": "2028-03-11"
     },
     {
       "word_key": "1383",
@@ -5291,6 +5282,15 @@
       "repetitions": 5,
       "last_studied": "2026-11-26",
       "next_review": "2027-04-06"
+    },
+    {
+      "word_key": "1372",
+      "status": "green",
+      "ease_factor": 3.08,
+      "interval_days": 450,
+      "repetitions": 6,
+      "last_studied": "2026-12-18",
+      "next_review": "2028-03-11"
     },
     {
       "word_key": "1392",
@@ -5617,15 +5617,6 @@
       "next_review": "2028-05-13"
     },
     {
-      "word_key": "1581",
-      "status": "green",
-      "ease_factor": 2.68,
-      "interval_days": 40,
-      "repetitions": 4,
-      "last_studied": "2026-12-16",
-      "next_review": "2027-01-24"
-    },
-    {
       "word_key": "1503",
       "status": "green",
       "ease_factor": 2.96,
@@ -5698,13 +5689,13 @@
       "next_review": "2028-05-08"
     },
     {
-      "word_key": "1542",
+      "word_key": "1581",
       "status": "green",
-      "ease_factor": 2.68,
-      "interval_days": 6,
-      "repetitions": 2,
-      "last_studied": "2026-12-16",
-      "next_review": "2026-12-21"
+      "ease_factor": 2.78,
+      "interval_days": 111,
+      "repetitions": 5,
+      "last_studied": "2026-12-18",
+      "next_review": "2027-04-07"
     },
     {
       "word_key": "1504",
@@ -5723,6 +5714,15 @@
       "repetitions": 6,
       "last_studied": "2026-12-07",
       "next_review": "2027-10-23"
+    },
+    {
+      "word_key": "1542",
+      "status": "green",
+      "ease_factor": 2.78,
+      "interval_days": 17,
+      "repetitions": 3,
+      "last_studied": "2026-12-18",
+      "next_review": "2027-01-03"
     },
     {
       "word_key": "1525",
@@ -6191,15 +6191,6 @@
       "repetitions": 6,
       "last_studied": "2026-11-27",
       "next_review": "2028-03-06"
-    },
-    {
-      "word_key": "1616",
-      "status": "green",
-      "ease_factor": 2.66,
-      "interval_days": 101,
-      "repetitions": 5,
-      "last_studied": "2026-12-07",
-      "next_review": "2027-03-18"
     },
     {
       "word_key": "1060",
@@ -6715,6 +6706,15 @@
       "next_review": "2027-04-11"
     },
     {
+      "word_key": "1616",
+      "status": "green",
+      "ease_factor": 2.76,
+      "interval_days": 279,
+      "repetitions": 6,
+      "last_studied": "2026-12-18",
+      "next_review": "2027-09-22"
+    },
+    {
       "word_key": "1084",
       "status": "green",
       "ease_factor": 2.7,
@@ -6740,6 +6740,15 @@
       "repetitions": 5,
       "last_studied": "2026-12-04",
       "next_review": "2027-03-25"
+    },
+    {
+      "word_key": "1640",
+      "status": "green",
+      "ease_factor": 2.52,
+      "interval_days": 6,
+      "repetitions": 2,
+      "last_studied": "2026-12-18",
+      "next_review": "2026-12-23"
     },
     {
       "word_key": "1086",
@@ -6868,15 +6877,6 @@
       "next_review": "2027-11-06"
     },
     {
-      "word_key": "1686",
-      "status": "green",
-      "ease_factor": 2.78,
-      "interval_days": 111,
-      "repetitions": 5,
-      "last_studied": "2026-11-27",
-      "next_review": "2027-03-18"
-    },
-    {
       "word_key": "1647",
       "status": "green",
       "ease_factor": 2.7,
@@ -6958,13 +6958,13 @@
       "next_review": "2027-11-08"
     },
     {
-      "word_key": "1111",
+      "word_key": "1654",
       "status": "green",
-      "ease_factor": 2.14,
-      "interval_days": 6,
-      "repetitions": 2,
-      "last_studied": "2026-12-16",
-      "next_review": "2026-12-21"
+      "ease_factor": 2.88,
+      "interval_days": 320,
+      "repetitions": 6,
+      "last_studied": "2026-12-18",
+      "next_review": "2027-11-02"
     },
     {
       "word_key": "1090",
@@ -7030,13 +7030,13 @@
       "next_review": "2027-12-09"
     },
     {
-      "word_key": "1640",
+      "word_key": "1111",
       "status": "green",
-      "ease_factor": 2.42,
-      "interval_days": 3,
-      "repetitions": 1,
-      "last_studied": "2026-12-16",
-      "next_review": "2026-12-18"
+      "ease_factor": 2.24,
+      "interval_days": 13,
+      "repetitions": 3,
+      "last_studied": "2026-12-18",
+      "next_review": "2026-12-30"
     },
     {
       "word_key": "1056",
@@ -7183,13 +7183,13 @@
       "next_review": "2028-01-30"
     },
     {
-      "word_key": "1654",
+      "word_key": "1686",
       "status": "green",
-      "ease_factor": 2.78,
-      "interval_days": 111,
-      "repetitions": 5,
-      "last_studied": "2026-11-27",
-      "next_review": "2027-03-18"
+      "ease_factor": 2.88,
+      "interval_days": 320,
+      "repetitions": 6,
+      "last_studied": "2026-12-18",
+      "next_review": "2027-11-02"
     },
     {
       "word_key": "1648",
@@ -7660,6 +7660,15 @@
       "next_review": "2027-11-25"
     },
     {
+      "word_key": "1705",
+      "status": "green",
+      "ease_factor": 2.98,
+      "interval_days": 378,
+      "repetitions": 6,
+      "last_studied": "2026-12-18",
+      "next_review": "2027-12-30"
+    },
+    {
       "word_key": "1733",
       "status": "green",
       "ease_factor": 2.6,
@@ -7730,15 +7739,6 @@
       "repetitions": 6,
       "last_studied": "2026-11-10",
       "next_review": "2027-11-26"
-    },
-    {
-      "word_key": "1705",
-      "status": "green",
-      "ease_factor": 2.88,
-      "interval_days": 127,
-      "repetitions": 5,
-      "last_studied": "2026-11-11",
-      "next_review": "2027-03-17"
     },
     {
       "word_key": "1696",
@@ -8407,6 +8407,15 @@
       "next_review": "2028-01-31"
     },
     {
+      "word_key": "1847",
+      "status": "green",
+      "ease_factor": 2.36,
+      "interval_days": 6,
+      "repetitions": 2,
+      "last_studied": "2026-12-18",
+      "next_review": "2026-12-23"
+    },
+    {
       "word_key": "1896",
       "status": "green",
       "ease_factor": 2.7,
@@ -8623,13 +8632,13 @@
       "next_review": "2027-10-20"
     },
     {
-      "word_key": "1892",
+      "word_key": "1835",
       "status": "green",
-      "ease_factor": 2.52,
-      "interval_days": 3,
-      "repetitions": 1,
-      "last_studied": "2026-12-16",
-      "next_review": "2026-12-18"
+      "ease_factor": 2.7,
+      "interval_days": 491,
+      "repetitions": 6,
+      "last_studied": "2026-12-18",
+      "next_review": "2028-04-21"
     },
     {
       "word_key": "1859",
@@ -8749,13 +8758,13 @@
       "next_review": "2028-02-11"
     },
     {
-      "word_key": "1835",
-      "status": "green",
-      "ease_factor": 2.6,
-      "interval_days": 182,
-      "repetitions": 5,
-      "last_studied": "2026-09-14",
-      "next_review": "2027-03-15"
+      "word_key": "1892",
+      "status": "red",
+      "ease_factor": 2.3,
+      "interval_days": 1,
+      "repetitions": 0,
+      "last_studied": "2026-12-18",
+      "next_review": "2026-12-18"
     },
     {
       "word_key": "1886",
@@ -8774,15 +8783,6 @@
       "repetitions": 6,
       "last_studied": "2026-12-12",
       "next_review": "2028-02-14"
-    },
-    {
-      "word_key": "1847",
-      "status": "green",
-      "ease_factor": 2.26,
-      "interval_days": 3,
-      "repetitions": 1,
-      "last_studied": "2026-12-16",
-      "next_review": "2026-12-18"
     },
     {
       "word_key": "1829",
@@ -9298,13 +9298,13 @@
       "next_review": "2027-10-26"
     },
     {
-      "word_key": "1899",
+      "word_key": "816",
       "status": "green",
-      "ease_factor": 2.26,
-      "interval_days": 3,
-      "repetitions": 1,
-      "last_studied": "2026-12-16",
-      "next_review": "2026-12-18"
+      "ease_factor": 2.7,
+      "interval_days": 491,
+      "repetitions": 6,
+      "last_studied": "2026-12-18",
+      "next_review": "2028-04-21"
     },
     {
       "word_key": "809",
@@ -9379,13 +9379,13 @@
       "next_review": "2027-10-23"
     },
     {
-      "word_key": "816",
+      "word_key": "1899",
       "status": "green",
-      "ease_factor": 2.6,
-      "interval_days": 182,
-      "repetitions": 5,
-      "last_studied": "2026-09-18",
-      "next_review": "2027-03-18"
+      "ease_factor": 2.36,
+      "interval_days": 6,
+      "repetitions": 2,
+      "last_studied": "2026-12-18",
+      "next_review": "2026-12-23"
     },
     {
       "word_key": "863",
@@ -9514,6 +9514,15 @@
       "next_review": "2027-10-27"
     },
     {
+      "word_key": "910",
+      "status": "green",
+      "ease_factor": 2.26,
+      "interval_days": 6,
+      "repetitions": 2,
+      "last_studied": "2026-12-18",
+      "next_review": "2026-12-23"
+    },
+    {
       "word_key": "925",
       "status": "green",
       "ease_factor": 2.76,
@@ -9566,15 +9575,6 @@
       "repetitions": 6,
       "last_studied": "2026-11-17",
       "next_review": "2027-10-26"
-    },
-    {
-      "word_key": "910",
-      "status": "green",
-      "ease_factor": 2.16,
-      "interval_days": 3,
-      "repetitions": 1,
-      "last_studied": "2026-12-16",
-      "next_review": "2026-12-18"
     },
     {
       "word_key": "882",
@@ -10135,15 +10135,6 @@
       "next_review": "2027-07-13"
     },
     {
-      "word_key": "980",
-      "status": "green",
-      "ease_factor": 2.3,
-      "interval_days": 127,
-      "repetitions": 6,
-      "last_studied": "2026-11-11",
-      "next_review": "2027-03-17"
-    },
-    {
       "word_key": "982",
       "status": "green",
       "ease_factor": 2.8,
@@ -10558,6 +10549,15 @@
       "next_review": "2027-07-18"
     },
     {
+      "word_key": "981",
+      "status": "green",
+      "ease_factor": 2.54,
+      "interval_days": 6,
+      "repetitions": 2,
+      "last_studied": "2026-12-18",
+      "next_review": "2026-12-23"
+    },
+    {
       "word_key": "954",
       "status": "green",
       "ease_factor": 2.88,
@@ -10603,13 +10603,13 @@
       "next_review": "2027-10-26"
     },
     {
-      "word_key": "981",
+      "word_key": "980",
       "status": "green",
-      "ease_factor": 2.44,
-      "interval_days": 3,
-      "repetitions": 1,
-      "last_studied": "2026-12-16",
-      "next_review": "2026-12-18"
+      "ease_factor": 2.4,
+      "interval_days": 305,
+      "repetitions": 7,
+      "last_studied": "2026-12-18",
+      "next_review": "2027-10-18"
     },
     {
       "word_key": "984",
@@ -10711,6 +10711,15 @@
       "next_review": "2028-01-07"
     },
     {
+      "word_key": "1136",
+      "status": "green",
+      "ease_factor": 2.82,
+      "interval_days": 299,
+      "repetitions": 6,
+      "last_studied": "2026-12-18",
+      "next_review": "2027-10-12"
+    },
+    {
       "word_key": "1078",
       "status": "green",
       "ease_factor": 2.68,
@@ -10808,15 +10817,6 @@
       "repetitions": 6,
       "last_studied": "2026-12-08",
       "next_review": "2028-01-05"
-    },
-    {
-      "word_key": "1136",
-      "status": "green",
-      "ease_factor": 2.72,
-      "interval_days": 106,
-      "repetitions": 5,
-      "last_studied": "2026-11-28",
-      "next_review": "2027-03-14"
     },
     {
       "word_key": "1073",
@@ -11406,11 +11406,11 @@
     {
       "word_key": "1172",
       "status": "green",
-      "ease_factor": 2.88,
-      "interval_days": 127,
-      "repetitions": 5,
-      "last_studied": "2026-11-12",
-      "next_review": "2027-03-18"
+      "ease_factor": 2.98,
+      "interval_days": 378,
+      "repetitions": 6,
+      "last_studied": "2026-12-18",
+      "next_review": "2027-12-30"
     },
     {
       "word_key": "1201",
@@ -11800,15 +11800,6 @@
       "next_review": "2027-10-28"
     },
     {
-      "word_key": "1284",
-      "status": "green",
-      "ease_factor": 2.98,
-      "interval_days": 146,
-      "repetitions": 5,
-      "last_studied": "2026-10-22",
-      "next_review": "2027-03-16"
-    },
-    {
       "word_key": "1256",
       "status": "green",
       "ease_factor": 2.8,
@@ -11933,6 +11924,15 @@
       "repetitions": 5,
       "last_studied": "2026-12-08",
       "next_review": "2027-05-02"
+    },
+    {
+      "word_key": "1284",
+      "status": "green",
+      "ease_factor": 3.08,
+      "interval_days": 450,
+      "repetitions": 6,
+      "last_studied": "2026-12-18",
+      "next_review": "2028-03-11"
     },
     {
       "word_key": "1246",
@@ -12295,13 +12295,13 @@
       "next_review": "2027-11-15"
     },
     {
-      "word_key": "1328",
+      "word_key": "1344",
       "status": "green",
-      "ease_factor": 2.98,
-      "interval_days": 146,
-      "repetitions": 5,
-      "last_studied": "2026-10-22",
-      "next_review": "2027-03-16"
+      "ease_factor": 3.08,
+      "interval_days": 450,
+      "repetitions": 6,
+      "last_studied": "2026-12-18",
+      "next_review": "2028-03-11"
     },
     {
       "word_key": "1337",
@@ -12448,13 +12448,13 @@
       "next_review": "2027-04-10"
     },
     {
-      "word_key": "1347",
+      "word_key": "1291",
       "status": "green",
       "ease_factor": 2.98,
-      "interval_days": 146,
-      "repetitions": 5,
-      "last_studied": "2026-10-22",
-      "next_review": "2027-03-16"
+      "interval_days": 378,
+      "repetitions": 6,
+      "last_studied": "2026-12-18",
+      "next_review": "2027-12-30"
     },
     {
       "word_key": "1361",
@@ -12493,13 +12493,13 @@
       "next_review": "2027-09-05"
     },
     {
-      "word_key": "1358",
+      "word_key": "1362",
       "status": "green",
-      "ease_factor": 2.98,
-      "interval_days": 146,
-      "repetitions": 5,
-      "last_studied": "2026-10-21",
-      "next_review": "2027-03-15"
+      "ease_factor": 3.08,
+      "interval_days": 450,
+      "repetitions": 6,
+      "last_studied": "2026-12-18",
+      "next_review": "2028-03-11"
     },
     {
       "word_key": "1293",
@@ -12509,6 +12509,15 @@
       "repetitions": 6,
       "last_studied": "2026-12-15",
       "next_review": "2028-03-13"
+    },
+    {
+      "word_key": "1345",
+      "status": "green",
+      "ease_factor": 3.08,
+      "interval_days": 450,
+      "repetitions": 6,
+      "last_studied": "2026-12-18",
+      "next_review": "2028-03-11"
     },
     {
       "word_key": "1352",
@@ -12556,13 +12565,13 @@
       "next_review": "2027-05-22"
     },
     {
-      "word_key": "1344",
+      "word_key": "1347",
       "status": "green",
-      "ease_factor": 2.98,
-      "interval_days": 146,
-      "repetitions": 5,
-      "last_studied": "2026-10-22",
-      "next_review": "2027-03-16"
+      "ease_factor": 3.08,
+      "interval_days": 450,
+      "repetitions": 6,
+      "last_studied": "2026-12-18",
+      "next_review": "2028-03-11"
     },
     {
       "word_key": "1292",
@@ -12574,13 +12583,13 @@
       "next_review": "2027-10-31"
     },
     {
-      "word_key": "1345",
+      "word_key": "1358",
       "status": "green",
-      "ease_factor": 2.98,
-      "interval_days": 146,
-      "repetitions": 5,
-      "last_studied": "2026-10-21",
-      "next_review": "2027-03-15"
+      "ease_factor": 3.08,
+      "interval_days": 450,
+      "repetitions": 6,
+      "last_studied": "2026-12-18",
+      "next_review": "2028-03-11"
     },
     {
       "word_key": "1339",
@@ -12592,13 +12601,13 @@
       "next_review": "2027-12-22"
     },
     {
-      "word_key": "1362",
+      "word_key": "1327",
       "status": "green",
-      "ease_factor": 2.98,
-      "interval_days": 146,
-      "repetitions": 5,
-      "last_studied": "2026-10-21",
-      "next_review": "2027-03-15"
+      "ease_factor": 3.08,
+      "interval_days": 450,
+      "repetitions": 6,
+      "last_studied": "2026-12-18",
+      "next_review": "2028-03-11"
     },
     {
       "word_key": "1295",
@@ -12608,15 +12617,6 @@
       "repetitions": 6,
       "last_studied": "2026-12-03",
       "next_review": "2027-10-31"
-    },
-    {
-      "word_key": "1291",
-      "status": "green",
-      "ease_factor": 2.88,
-      "interval_days": 127,
-      "repetitions": 5,
-      "last_studied": "2026-11-12",
-      "next_review": "2027-03-18"
     },
     {
       "word_key": "1353",
@@ -12664,13 +12664,13 @@
       "next_review": "2027-12-20"
     },
     {
-      "word_key": "1327",
+      "word_key": "1328",
       "status": "green",
-      "ease_factor": 2.98,
-      "interval_days": 146,
-      "repetitions": 5,
-      "last_studied": "2026-10-22",
-      "next_review": "2027-03-16"
+      "ease_factor": 3.08,
+      "interval_days": 450,
+      "repetitions": 6,
+      "last_studied": "2026-12-18",
+      "next_review": "2028-03-11"
     },
     {
       "word_key": "1332",
@@ -12898,13 +12898,22 @@
       "next_review": "2027-04-06"
     },
     {
-      "word_key": "55",
+      "word_key": "1399",
       "status": "green",
-      "ease_factor": 3,
-      "interval_days": 147,
-      "repetitions": 5,
-      "last_studied": "2026-10-19",
-      "next_review": "2027-03-14"
+      "ease_factor": 2.84,
+      "interval_days": 45,
+      "repetitions": 4,
+      "last_studied": "2026-12-18",
+      "next_review": "2027-01-31"
+    },
+    {
+      "word_key": "56",
+      "status": "green",
+      "ease_factor": 3.1,
+      "interval_days": 456,
+      "repetitions": 6,
+      "last_studied": "2026-12-18",
+      "next_review": "2028-03-17"
     },
     {
       "word_key": "388",
@@ -12952,31 +12961,31 @@
       "next_review": "2027-12-15"
     },
     {
-      "word_key": "57",
-      "status": "green",
-      "ease_factor": 3,
-      "interval_days": 147,
-      "repetitions": 5,
-      "last_studied": "2026-10-19",
-      "next_review": "2027-03-14"
-    },
-    {
-      "word_key": "56",
-      "status": "green",
-      "ease_factor": 3,
-      "interval_days": 147,
-      "repetitions": 5,
-      "last_studied": "2026-10-19",
-      "next_review": "2027-03-14"
-    },
-    {
       "word_key": "59",
       "status": "green",
-      "ease_factor": 3,
-      "interval_days": 147,
-      "repetitions": 5,
-      "last_studied": "2026-10-19",
-      "next_review": "2027-03-14"
+      "ease_factor": 3.1,
+      "interval_days": 456,
+      "repetitions": 6,
+      "last_studied": "2026-12-18",
+      "next_review": "2028-03-17"
+    },
+    {
+      "word_key": "57",
+      "status": "green",
+      "ease_factor": 3.1,
+      "interval_days": 456,
+      "repetitions": 6,
+      "last_studied": "2026-12-18",
+      "next_review": "2028-03-17"
+    },
+    {
+      "word_key": "1370",
+      "status": "green",
+      "ease_factor": 3.08,
+      "interval_days": 450,
+      "repetitions": 6,
+      "last_studied": "2026-12-18",
+      "next_review": "2028-03-11"
     },
     {
       "word_key": "371",
@@ -12988,22 +12997,22 @@
       "next_review": "2027-09-15"
     },
     {
-      "word_key": "1370",
+      "word_key": "1371",
       "status": "green",
-      "ease_factor": 2.98,
-      "interval_days": 146,
-      "repetitions": 5,
-      "last_studied": "2026-10-21",
-      "next_review": "2027-03-15"
+      "ease_factor": 3.08,
+      "interval_days": 450,
+      "repetitions": 6,
+      "last_studied": "2026-12-18",
+      "next_review": "2028-03-11"
     },
     {
-      "word_key": "1399",
+      "word_key": "55",
       "status": "green",
-      "ease_factor": 2.74,
-      "interval_days": 16,
-      "repetitions": 3,
-      "last_studied": "2026-12-16",
-      "next_review": "2026-12-31"
+      "ease_factor": 3.1,
+      "interval_days": 456,
+      "repetitions": 6,
+      "last_studied": "2026-12-18",
+      "next_review": "2028-03-17"
     },
     {
       "word_key": "228",
@@ -13049,15 +13058,6 @@
       "repetitions": 6,
       "last_studied": "2026-12-08",
       "next_review": "2028-01-04"
-    },
-    {
-      "word_key": "385",
-      "status": "green",
-      "ease_factor": 2.74,
-      "interval_days": 110,
-      "repetitions": 5,
-      "last_studied": "2026-11-27",
-      "next_review": "2027-03-17"
     },
     {
       "word_key": "1375",
@@ -13123,22 +13123,22 @@
       "next_review": "2027-10-23"
     },
     {
-      "word_key": "1371",
-      "status": "green",
-      "ease_factor": 2.98,
-      "interval_days": 146,
-      "repetitions": 5,
-      "last_studied": "2026-10-21",
-      "next_review": "2027-03-15"
-    },
-    {
       "word_key": "1395",
       "status": "green",
-      "ease_factor": 2.98,
-      "interval_days": 146,
-      "repetitions": 5,
-      "last_studied": "2026-10-21",
-      "next_review": "2027-03-15"
+      "ease_factor": 3.08,
+      "interval_days": 450,
+      "repetitions": 6,
+      "last_studied": "2026-12-18",
+      "next_review": "2028-03-11"
+    },
+    {
+      "word_key": "385",
+      "status": "green",
+      "ease_factor": 2.84,
+      "interval_days": 312,
+      "repetitions": 6,
+      "last_studied": "2026-12-18",
+      "next_review": "2027-10-25"
     },
     {
       "word_key": "389",
@@ -14475,11 +14475,11 @@
     {
       "word_key": "511",
       "status": "green",
-      "ease_factor": 2.42,
-      "interval_days": 6,
-      "repetitions": 2,
-      "last_studied": "2026-12-16",
-      "next_review": "2026-12-21"
+      "ease_factor": 2.52,
+      "interval_days": 15,
+      "repetitions": 3,
+      "last_studied": "2026-12-18",
+      "next_review": "2027-01-01"
     },
     {
       "word_key": "496",
@@ -16093,15 +16093,6 @@
       "next_review": "2027-04-20"
     },
     {
-      "word_key": "723",
-      "status": "green",
-      "ease_factor": 2.06,
-      "interval_days": 25,
-      "repetitions": 4,
-      "last_studied": "2026-12-16",
-      "next_review": "2027-01-09"
-    },
-    {
       "word_key": "702",
       "status": "green",
       "ease_factor": 3,
@@ -16181,6 +16172,15 @@
       "repetitions": 5,
       "last_studied": "2026-11-24",
       "next_review": "2027-04-20"
+    },
+    {
+      "word_key": "723",
+      "status": "green",
+      "ease_factor": 2.16,
+      "interval_days": 54,
+      "repetitions": 5,
+      "last_studied": "2026-12-18",
+      "next_review": "2027-02-09"
     },
     {
       "word_key": "715",
@@ -16732,15 +16732,6 @@
       "next_review": "2027-04-02"
     },
     {
-      "word_key": "757",
-      "status": "green",
-      "ease_factor": 2.6,
-      "interval_days": 91,
-      "repetitions": 5,
-      "last_studied": "2026-12-15",
-      "next_review": "2027-03-14"
-    },
-    {
       "word_key": "753",
       "status": "green",
       "ease_factor": 3,
@@ -16757,15 +16748,6 @@
       "repetitions": 7,
       "last_studied": "2026-12-15",
       "next_review": "2027-06-21"
-    },
-    {
-      "word_key": "778",
-      "status": "green",
-      "ease_factor": 2.24,
-      "interval_days": 58,
-      "repetitions": 5,
-      "last_studied": "2026-12-16",
-      "next_review": "2027-02-11"
     },
     {
       "word_key": "771",
@@ -16829,6 +16811,24 @@
       "repetitions": 5,
       "last_studied": "2026-11-25",
       "next_review": "2027-04-21"
+    },
+    {
+      "word_key": "778",
+      "status": "green",
+      "ease_factor": 2.34,
+      "interval_days": 136,
+      "repetitions": 6,
+      "last_studied": "2026-12-18",
+      "next_review": "2027-05-02"
+    },
+    {
+      "word_key": "757",
+      "status": "green",
+      "ease_factor": 2.7,
+      "interval_days": 246,
+      "repetitions": 6,
+      "last_studied": "2026-12-18",
+      "next_review": "2027-08-20"
     },
     {
       "word_key": "787",
@@ -17102,6 +17102,381 @@
     }
   ],
   "logs": [
+    {
+      "word_key": "1892",
+      "rating": 4,
+      "reviewed_at": "2026-12-18T10:57:41.596814+00:00"
+    },
+    {
+      "word_key": "1686",
+      "rating": 4,
+      "reviewed_at": "2026-12-18T10:57:38.414475+00:00"
+    },
+    {
+      "word_key": "1654",
+      "rating": 4,
+      "reviewed_at": "2026-12-18T10:57:38.011822+00:00"
+    },
+    {
+      "word_key": "1616",
+      "rating": 4,
+      "reviewed_at": "2026-12-18T10:57:37.56805+00:00"
+    },
+    {
+      "word_key": "1462",
+      "rating": 4,
+      "reviewed_at": "2026-12-18T10:57:36.960576+00:00"
+    },
+    {
+      "word_key": "1291",
+      "rating": 4,
+      "reviewed_at": "2026-12-18T10:57:36.360887+00:00"
+    },
+    {
+      "word_key": "1172",
+      "rating": 4,
+      "reviewed_at": "2026-12-18T10:57:35.981928+00:00"
+    },
+    {
+      "word_key": "816",
+      "rating": 4,
+      "reviewed_at": "2026-12-18T10:57:35.489739+00:00"
+    },
+    {
+      "word_key": "88",
+      "rating": 4,
+      "reviewed_at": "2026-12-18T10:57:35.086439+00:00"
+    },
+    {
+      "word_key": "87",
+      "rating": 4,
+      "reviewed_at": "2026-12-18T10:57:34.715159+00:00"
+    },
+    {
+      "word_key": "86",
+      "rating": 4,
+      "reviewed_at": "2026-12-18T10:57:34.386707+00:00"
+    },
+    {
+      "word_key": "39",
+      "rating": 4,
+      "reviewed_at": "2026-12-18T10:57:33.792327+00:00"
+    },
+    {
+      "word_key": "1705",
+      "rating": 4,
+      "reviewed_at": "2026-12-18T10:57:33.35821+00:00"
+    },
+    {
+      "word_key": "1390",
+      "rating": 4,
+      "reviewed_at": "2026-12-18T10:57:32.883492+00:00"
+    },
+    {
+      "word_key": "1018",
+      "rating": 4,
+      "reviewed_at": "2026-12-18T10:57:32.458621+00:00"
+    },
+    {
+      "word_key": "980",
+      "rating": 4,
+      "reviewed_at": "2026-12-18T10:57:31.178962+00:00"
+    },
+    {
+      "word_key": "969",
+      "rating": 4,
+      "reviewed_at": "2026-12-18T10:57:30.26286+00:00"
+    },
+    {
+      "word_key": "385",
+      "rating": 4,
+      "reviewed_at": "2026-12-18T10:57:29.236498+00:00"
+    },
+    {
+      "word_key": "376",
+      "rating": 4,
+      "reviewed_at": "2026-12-18T10:57:27.809233+00:00"
+    },
+    {
+      "word_key": "298",
+      "rating": 4,
+      "reviewed_at": "2026-12-18T10:57:26.9003+00:00"
+    },
+    {
+      "word_key": "84",
+      "rating": 4,
+      "reviewed_at": "2026-12-18T10:57:25.352055+00:00"
+    },
+    {
+      "word_key": "83",
+      "rating": 4,
+      "reviewed_at": "2026-12-18T10:57:23.95374+00:00"
+    },
+    {
+      "word_key": "82",
+      "rating": 4,
+      "reviewed_at": "2026-12-18T10:57:23.378246+00:00"
+    },
+    {
+      "word_key": "81",
+      "rating": 4,
+      "reviewed_at": "2026-12-18T10:57:22.423506+00:00"
+    },
+    {
+      "word_key": "76",
+      "rating": 4,
+      "reviewed_at": "2026-12-18T10:57:21.352608+00:00"
+    },
+    {
+      "word_key": "74",
+      "rating": 4,
+      "reviewed_at": "2026-12-18T10:57:20.442235+00:00"
+    },
+    {
+      "word_key": "73",
+      "rating": 4,
+      "reviewed_at": "2026-12-18T10:57:19.928351+00:00"
+    },
+    {
+      "word_key": "70",
+      "rating": 4,
+      "reviewed_at": "2026-12-18T10:56:04.76181+00:00"
+    },
+    {
+      "word_key": "1450",
+      "rating": 4,
+      "reviewed_at": "2026-12-18T10:55:19.923728+00:00"
+    },
+    {
+      "word_key": "1391",
+      "rating": 4,
+      "reviewed_at": "2026-12-18T10:55:17.555662+00:00"
+    },
+    {
+      "word_key": "1347",
+      "rating": 4,
+      "reviewed_at": "2026-12-18T10:55:02.800329+00:00"
+    },
+    {
+      "word_key": "1344",
+      "rating": 4,
+      "reviewed_at": "2026-12-18T10:54:57.775753+00:00"
+    },
+    {
+      "word_key": "1328",
+      "rating": 4,
+      "reviewed_at": "2026-12-18T10:54:45.437424+00:00"
+    },
+    {
+      "word_key": "1327",
+      "rating": 4,
+      "reviewed_at": "2026-12-18T10:54:37.52814+00:00"
+    },
+    {
+      "word_key": "1284",
+      "rating": 4,
+      "reviewed_at": "2026-12-18T10:54:35.801968+00:00"
+    },
+    {
+      "word_key": "1280",
+      "rating": 4,
+      "reviewed_at": "2026-12-18T10:53:12.265049+00:00"
+    },
+    {
+      "word_key": "47",
+      "rating": 4,
+      "reviewed_at": "2026-12-18T10:52:43.434494+00:00"
+    },
+    {
+      "word_key": "1835",
+      "rating": 4,
+      "reviewed_at": "2026-12-18T10:52:41.956868+00:00"
+    },
+    {
+      "word_key": "1395",
+      "rating": 4,
+      "reviewed_at": "2026-12-18T10:52:28.609955+00:00"
+    },
+    {
+      "word_key": "1393",
+      "rating": 4,
+      "reviewed_at": "2026-12-18T10:52:27.68824+00:00"
+    },
+    {
+      "word_key": "1389",
+      "rating": 4,
+      "reviewed_at": "2026-12-18T10:52:23.208106+00:00"
+    },
+    {
+      "word_key": "1372",
+      "rating": 4,
+      "reviewed_at": "2026-12-18T10:51:10.143731+00:00"
+    },
+    {
+      "word_key": "1371",
+      "rating": 4,
+      "reviewed_at": "2026-12-18T10:51:07.475756+00:00"
+    },
+    {
+      "word_key": "1370",
+      "rating": 4,
+      "reviewed_at": "2026-12-18T10:50:54.798653+00:00"
+    },
+    {
+      "word_key": "1362",
+      "rating": 4,
+      "reviewed_at": "2026-12-18T10:50:42.084304+00:00"
+    },
+    {
+      "word_key": "1358",
+      "rating": 4,
+      "reviewed_at": "2026-12-18T10:50:36.399146+00:00"
+    },
+    {
+      "word_key": "1345",
+      "rating": 4,
+      "reviewed_at": "2026-12-18T10:50:27.049001+00:00"
+    },
+    {
+      "word_key": "69",
+      "rating": 4,
+      "reviewed_at": "2026-12-18T10:50:22.659007+00:00"
+    },
+    {
+      "word_key": "64",
+      "rating": 4,
+      "reviewed_at": "2026-12-18T10:50:19.972457+00:00"
+    },
+    {
+      "word_key": "1495",
+      "rating": 4,
+      "reviewed_at": "2026-12-18T10:50:13.638523+00:00"
+    },
+    {
+      "word_key": "1467",
+      "rating": 4,
+      "reviewed_at": "2026-12-18T10:50:11.446205+00:00"
+    },
+    {
+      "word_key": "1136",
+      "rating": 4,
+      "reviewed_at": "2026-12-18T10:50:08.927381+00:00"
+    },
+    {
+      "word_key": "757",
+      "rating": 4,
+      "reviewed_at": "2026-12-18T10:50:06.657795+00:00"
+    },
+    {
+      "word_key": "112",
+      "rating": 4,
+      "reviewed_at": "2026-12-18T10:50:05.32659+00:00"
+    },
+    {
+      "word_key": "59",
+      "rating": 4,
+      "reviewed_at": "2026-12-18T10:49:52.219426+00:00"
+    },
+    {
+      "word_key": "57",
+      "rating": 4,
+      "reviewed_at": "2026-12-18T10:49:22.124369+00:00"
+    },
+    {
+      "word_key": "56",
+      "rating": 4,
+      "reviewed_at": "2026-12-18T10:49:18.104978+00:00"
+    },
+    {
+      "word_key": "55",
+      "rating": 4,
+      "reviewed_at": "2026-12-18T10:49:16.671965+00:00"
+    },
+    {
+      "word_key": "13",
+      "rating": 4,
+      "reviewed_at": "2026-12-18T10:49:15.460182+00:00"
+    },
+    {
+      "word_key": "778",
+      "rating": 4,
+      "reviewed_at": "2026-12-18T10:49:07.902071+00:00"
+    },
+    {
+      "word_key": "1863",
+      "rating": 4,
+      "reviewed_at": "2026-12-18T10:49:06.137828+00:00"
+    },
+    {
+      "word_key": "1581",
+      "rating": 4,
+      "reviewed_at": "2026-12-18T10:49:03.086322+00:00"
+    },
+    {
+      "word_key": "723",
+      "rating": 4,
+      "reviewed_at": "2026-12-18T10:48:50.175287+00:00"
+    },
+    {
+      "word_key": "1399",
+      "rating": 4,
+      "reviewed_at": "2026-12-18T10:48:40.125422+00:00"
+    },
+    {
+      "word_key": "1542",
+      "rating": 4,
+      "reviewed_at": "2026-12-18T10:48:38.289445+00:00"
+    },
+    {
+      "word_key": "1111",
+      "rating": 4,
+      "reviewed_at": "2026-12-18T10:48:33.356648+00:00"
+    },
+    {
+      "word_key": "511",
+      "rating": 4,
+      "reviewed_at": "2026-12-18T10:48:30.930313+00:00"
+    },
+    {
+      "word_key": "1899",
+      "rating": 4,
+      "reviewed_at": "2026-12-18T10:48:30.497079+00:00"
+    },
+    {
+      "word_key": "1892",
+      "rating": 1,
+      "reviewed_at": "2026-12-18T10:47:45.473962+00:00"
+    },
+    {
+      "word_key": "1847",
+      "rating": 4,
+      "reviewed_at": "2026-12-18T10:47:43.500929+00:00"
+    },
+    {
+      "word_key": "1640",
+      "rating": 4,
+      "reviewed_at": "2026-12-18T10:47:41.443335+00:00"
+    },
+    {
+      "word_key": "1135",
+      "rating": 4,
+      "reviewed_at": "2026-12-18T10:47:39.888183+00:00"
+    },
+    {
+      "word_key": "981",
+      "rating": 4,
+      "reviewed_at": "2026-12-18T10:47:38.301987+00:00"
+    },
+    {
+      "word_key": "910",
+      "rating": 4,
+      "reviewed_at": "2026-12-18T10:47:35.665201+00:00"
+    },
+    {
+      "word_key": "1325",
+      "rating": 4,
+      "reviewed_at": "2026-12-18T10:47:34.116013+00:00"
+    },
     {
       "word_key": "1325",
       "rating": 4,
@@ -166443,8 +166818,203 @@
       "reviewed_at": "2026-04-02T12:57:15.347774+00:00"
     },
     {
+      "word_key": "1713",
+      "rating": 1,
+      "reviewed_at": "2026-04-02T03:00:00+00:00"
+    },
+    {
+      "word_key": "1659",
+      "rating": 4,
+      "reviewed_at": "2026-04-02T03:00:00+00:00"
+    },
+    {
+      "word_key": "1660",
+      "rating": 4,
+      "reviewed_at": "2026-04-02T03:00:00+00:00"
+    },
+    {
+      "word_key": "1662",
+      "rating": 4,
+      "reviewed_at": "2026-04-02T03:00:00+00:00"
+    },
+    {
+      "word_key": "1663",
+      "rating": 4,
+      "reviewed_at": "2026-04-02T03:00:00+00:00"
+    },
+    {
+      "word_key": "1666",
+      "rating": 4,
+      "reviewed_at": "2026-04-02T03:00:00+00:00"
+    },
+    {
+      "word_key": "1674",
+      "rating": 4,
+      "reviewed_at": "2026-04-02T03:00:00+00:00"
+    },
+    {
+      "word_key": "1682",
+      "rating": 1,
+      "reviewed_at": "2026-04-02T03:00:00+00:00"
+    },
+    {
+      "word_key": "1686",
+      "rating": 4,
+      "reviewed_at": "2026-04-02T03:00:00+00:00"
+    },
+    {
+      "word_key": "1693",
+      "rating": 1,
+      "reviewed_at": "2026-04-02T03:00:00+00:00"
+    },
+    {
+      "word_key": "1694",
+      "rating": 4,
+      "reviewed_at": "2026-04-02T03:00:00+00:00"
+    },
+    {
+      "word_key": "1695",
+      "rating": 4,
+      "reviewed_at": "2026-04-02T03:00:00+00:00"
+    },
+    {
+      "word_key": "1696",
+      "rating": 4,
+      "reviewed_at": "2026-04-02T03:00:00+00:00"
+    },
+    {
+      "word_key": "1697",
+      "rating": 1,
+      "reviewed_at": "2026-04-02T03:00:00+00:00"
+    },
+    {
+      "word_key": "1699",
+      "rating": 1,
+      "reviewed_at": "2026-04-02T03:00:00+00:00"
+    },
+    {
+      "word_key": "1700",
+      "rating": 1,
+      "reviewed_at": "2026-04-02T03:00:00+00:00"
+    },
+    {
+      "word_key": "1701",
+      "rating": 4,
+      "reviewed_at": "2026-04-02T03:00:00+00:00"
+    },
+    {
+      "word_key": "1702",
+      "rating": 4,
+      "reviewed_at": "2026-04-02T03:00:00+00:00"
+    },
+    {
+      "word_key": "1703",
+      "rating": 1,
+      "reviewed_at": "2026-04-02T03:00:00+00:00"
+    },
+    {
+      "word_key": "1704",
+      "rating": 4,
+      "reviewed_at": "2026-04-02T03:00:00+00:00"
+    },
+    {
+      "word_key": "1705",
+      "rating": 1,
+      "reviewed_at": "2026-04-02T03:00:00+00:00"
+    },
+    {
+      "word_key": "1706",
+      "rating": 1,
+      "reviewed_at": "2026-04-02T03:00:00+00:00"
+    },
+    {
+      "word_key": "1707",
+      "rating": 1,
+      "reviewed_at": "2026-04-02T03:00:00+00:00"
+    },
+    {
+      "word_key": "1708",
+      "rating": 1,
+      "reviewed_at": "2026-04-02T03:00:00+00:00"
+    },
+    {
+      "word_key": "1709",
+      "rating": 1,
+      "reviewed_at": "2026-04-02T03:00:00+00:00"
+    },
+    {
+      "word_key": "1710",
+      "rating": 1,
+      "reviewed_at": "2026-04-02T03:00:00+00:00"
+    },
+    {
       "word_key": "1711",
       "rating": 1,
+      "reviewed_at": "2026-04-02T03:00:00+00:00"
+    },
+    {
+      "word_key": "1712",
+      "rating": 1,
+      "reviewed_at": "2026-04-02T03:00:00+00:00"
+    },
+    {
+      "word_key": "1637",
+      "rating": 4,
+      "reviewed_at": "2026-04-02T03:00:00+00:00"
+    },
+    {
+      "word_key": "1714",
+      "rating": 1,
+      "reviewed_at": "2026-04-02T03:00:00+00:00"
+    },
+    {
+      "word_key": "1715",
+      "rating": 1,
+      "reviewed_at": "2026-04-02T03:00:00+00:00"
+    },
+    {
+      "word_key": "1716",
+      "rating": 1,
+      "reviewed_at": "2026-04-02T03:00:00+00:00"
+    },
+    {
+      "word_key": "1655",
+      "rating": 4,
+      "reviewed_at": "2026-04-02T03:00:00+00:00"
+    },
+    {
+      "word_key": "1653",
+      "rating": 4,
+      "reviewed_at": "2026-04-02T03:00:00+00:00"
+    },
+    {
+      "word_key": "1650",
+      "rating": 1,
+      "reviewed_at": "2026-04-02T03:00:00+00:00"
+    },
+    {
+      "word_key": "1649",
+      "rating": 4,
+      "reviewed_at": "2026-04-02T03:00:00+00:00"
+    },
+    {
+      "word_key": "1648",
+      "rating": 4,
+      "reviewed_at": "2026-04-02T03:00:00+00:00"
+    },
+    {
+      "word_key": "1647",
+      "rating": 4,
+      "reviewed_at": "2026-04-02T03:00:00+00:00"
+    },
+    {
+      "word_key": "1644",
+      "rating": 1,
+      "reviewed_at": "2026-04-02T03:00:00+00:00"
+    },
+    {
+      "word_key": "1641",
+      "rating": 4,
       "reviewed_at": "2026-04-02T03:00:00+00:00"
     },
     {
@@ -166496,216 +167066,6 @@
       "word_key": "1617",
       "rating": 4,
       "reviewed_at": "2026-04-02T03:00:00+00:00"
-    },
-    {
-      "word_key": "1637",
-      "rating": 4,
-      "reviewed_at": "2026-04-02T03:00:00+00:00"
-    },
-    {
-      "word_key": "1659",
-      "rating": 4,
-      "reviewed_at": "2026-04-02T03:00:00+00:00"
-    },
-    {
-      "word_key": "1660",
-      "rating": 4,
-      "reviewed_at": "2026-04-02T03:00:00+00:00"
-    },
-    {
-      "word_key": "1662",
-      "rating": 4,
-      "reviewed_at": "2026-04-02T03:00:00+00:00"
-    },
-    {
-      "word_key": "1663",
-      "rating": 4,
-      "reviewed_at": "2026-04-02T03:00:00+00:00"
-    },
-    {
-      "word_key": "1666",
-      "rating": 4,
-      "reviewed_at": "2026-04-02T03:00:00+00:00"
-    },
-    {
-      "word_key": "1674",
-      "rating": 4,
-      "reviewed_at": "2026-04-02T03:00:00+00:00"
-    },
-    {
-      "word_key": "1682",
-      "rating": 1,
-      "reviewed_at": "2026-04-02T03:00:00+00:00"
-    },
-    {
-      "word_key": "1686",
-      "rating": 4,
-      "reviewed_at": "2026-04-02T03:00:00+00:00"
-    },
-    {
-      "word_key": "1716",
-      "rating": 1,
-      "reviewed_at": "2026-04-02T03:00:00+00:00"
-    },
-    {
-      "word_key": "1715",
-      "rating": 1,
-      "reviewed_at": "2026-04-02T03:00:00+00:00"
-    },
-    {
-      "word_key": "1714",
-      "rating": 1,
-      "reviewed_at": "2026-04-02T03:00:00+00:00"
-    },
-    {
-      "word_key": "1713",
-      "rating": 1,
-      "reviewed_at": "2026-04-02T03:00:00+00:00"
-    },
-    {
-      "word_key": "1712",
-      "rating": 1,
-      "reviewed_at": "2026-04-02T03:00:00+00:00"
-    },
-    {
-      "word_key": "1710",
-      "rating": 1,
-      "reviewed_at": "2026-04-02T03:00:00+00:00"
-    },
-    {
-      "word_key": "1641",
-      "rating": 4,
-      "reviewed_at": "2026-04-02T03:00:00+00:00"
-    },
-    {
-      "word_key": "1644",
-      "rating": 1,
-      "reviewed_at": "2026-04-02T03:00:00+00:00"
-    },
-    {
-      "word_key": "1647",
-      "rating": 4,
-      "reviewed_at": "2026-04-02T03:00:00+00:00"
-    },
-    {
-      "word_key": "1648",
-      "rating": 4,
-      "reviewed_at": "2026-04-02T03:00:00+00:00"
-    },
-    {
-      "word_key": "1649",
-      "rating": 4,
-      "reviewed_at": "2026-04-02T03:00:00+00:00"
-    },
-    {
-      "word_key": "1650",
-      "rating": 1,
-      "reviewed_at": "2026-04-02T03:00:00+00:00"
-    },
-    {
-      "word_key": "1653",
-      "rating": 4,
-      "reviewed_at": "2026-04-02T03:00:00+00:00"
-    },
-    {
-      "word_key": "1655",
-      "rating": 4,
-      "reviewed_at": "2026-04-02T03:00:00+00:00"
-    },
-    {
-      "word_key": "1709",
-      "rating": 1,
-      "reviewed_at": "2026-04-02T03:00:00+00:00"
-    },
-    {
-      "word_key": "1708",
-      "rating": 1,
-      "reviewed_at": "2026-04-02T03:00:00+00:00"
-    },
-    {
-      "word_key": "1707",
-      "rating": 1,
-      "reviewed_at": "2026-04-02T03:00:00+00:00"
-    },
-    {
-      "word_key": "1706",
-      "rating": 1,
-      "reviewed_at": "2026-04-02T03:00:00+00:00"
-    },
-    {
-      "word_key": "1705",
-      "rating": 1,
-      "reviewed_at": "2026-04-02T03:00:00+00:00"
-    },
-    {
-      "word_key": "1704",
-      "rating": 4,
-      "reviewed_at": "2026-04-02T03:00:00+00:00"
-    },
-    {
-      "word_key": "1703",
-      "rating": 1,
-      "reviewed_at": "2026-04-02T03:00:00+00:00"
-    },
-    {
-      "word_key": "1702",
-      "rating": 4,
-      "reviewed_at": "2026-04-02T03:00:00+00:00"
-    },
-    {
-      "word_key": "1701",
-      "rating": 4,
-      "reviewed_at": "2026-04-02T03:00:00+00:00"
-    },
-    {
-      "word_key": "1700",
-      "rating": 1,
-      "reviewed_at": "2026-04-02T03:00:00+00:00"
-    },
-    {
-      "word_key": "1699",
-      "rating": 1,
-      "reviewed_at": "2026-04-02T03:00:00+00:00"
-    },
-    {
-      "word_key": "1697",
-      "rating": 1,
-      "reviewed_at": "2026-04-02T03:00:00+00:00"
-    },
-    {
-      "word_key": "1696",
-      "rating": 4,
-      "reviewed_at": "2026-04-02T03:00:00+00:00"
-    },
-    {
-      "word_key": "1695",
-      "rating": 4,
-      "reviewed_at": "2026-04-02T03:00:00+00:00"
-    },
-    {
-      "word_key": "1694",
-      "rating": 4,
-      "reviewed_at": "2026-04-02T03:00:00+00:00"
-    },
-    {
-      "word_key": "1693",
-      "rating": 1,
-      "reviewed_at": "2026-04-02T03:00:00+00:00"
-    },
-    {
-      "word_key": "1641",
-      "rating": 1,
-      "reviewed_at": "2026-04-01T13:00:00+00:00"
-    },
-    {
-      "word_key": "1643",
-      "rating": 4,
-      "reviewed_at": "2026-04-01T13:00:00+00:00"
-    },
-    {
-      "word_key": "1645",
-      "rating": 4,
-      "reviewed_at": "2026-04-01T13:00:00+00:00"
     },
     {
       "word_key": "1646",
@@ -166823,41 +167183,6 @@
       "reviewed_at": "2026-04-01T13:00:00+00:00"
     },
     {
-      "word_key": "1705",
-      "rating": 1,
-      "reviewed_at": "2026-04-01T13:00:00+00:00"
-    },
-    {
-      "word_key": "1701",
-      "rating": 1,
-      "reviewed_at": "2026-04-01T13:00:00+00:00"
-    },
-    {
-      "word_key": "1704",
-      "rating": 1,
-      "reviewed_at": "2026-04-01T13:00:00+00:00"
-    },
-    {
-      "word_key": "1703",
-      "rating": 1,
-      "reviewed_at": "2026-04-01T13:00:00+00:00"
-    },
-    {
-      "word_key": "1702",
-      "rating": 1,
-      "reviewed_at": "2026-04-01T13:00:00+00:00"
-    },
-    {
-      "word_key": "1639",
-      "rating": 4,
-      "reviewed_at": "2026-04-01T13:00:00+00:00"
-    },
-    {
-      "word_key": "1642",
-      "rating": 4,
-      "reviewed_at": "2026-04-01T13:00:00+00:00"
-    },
-    {
       "word_key": "1698",
       "rating": 4,
       "reviewed_at": "2026-04-01T13:00:00+00:00"
@@ -166869,6 +167194,31 @@
     },
     {
       "word_key": "1700",
+      "rating": 1,
+      "reviewed_at": "2026-04-01T13:00:00+00:00"
+    },
+    {
+      "word_key": "1701",
+      "rating": 1,
+      "reviewed_at": "2026-04-01T13:00:00+00:00"
+    },
+    {
+      "word_key": "1702",
+      "rating": 1,
+      "reviewed_at": "2026-04-01T13:00:00+00:00"
+    },
+    {
+      "word_key": "1703",
+      "rating": 1,
+      "reviewed_at": "2026-04-01T13:00:00+00:00"
+    },
+    {
+      "word_key": "1704",
+      "rating": 1,
+      "reviewed_at": "2026-04-01T13:00:00+00:00"
+    },
+    {
+      "word_key": "1705",
       "rating": 1,
       "reviewed_at": "2026-04-01T13:00:00+00:00"
     },
@@ -166939,6 +167289,31 @@
     },
     {
       "word_key": "1638",
+      "rating": 4,
+      "reviewed_at": "2026-04-01T13:00:00+00:00"
+    },
+    {
+      "word_key": "1639",
+      "rating": 4,
+      "reviewed_at": "2026-04-01T13:00:00+00:00"
+    },
+    {
+      "word_key": "1641",
+      "rating": 1,
+      "reviewed_at": "2026-04-01T13:00:00+00:00"
+    },
+    {
+      "word_key": "1642",
+      "rating": 4,
+      "reviewed_at": "2026-04-01T13:00:00+00:00"
+    },
+    {
+      "word_key": "1643",
+      "rating": 4,
+      "reviewed_at": "2026-04-01T13:00:00+00:00"
+    },
+    {
+      "word_key": "1645",
       "rating": 4,
       "reviewed_at": "2026-04-01T13:00:00+00:00"
     },
